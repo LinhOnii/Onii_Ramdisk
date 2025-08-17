@@ -14,7 +14,7 @@ Onii Ramdisk is a **free iCloud bypass tool** based on the **Checkm8 exploit**. 
 This tool is strictly for educational purposes and for unlocking personally owned devices. Do not use it for illegal activities. If this tool is misused for commercial gain, the project will be shut down to protect the developer’s reputation.
 
 📢 Developer Contact:
-📌 Telegram: @always_free_btw x @linhdzvcl
+📌 Telegram: @Chopinmynuts x @linhdzvcl
 
 ---
 
